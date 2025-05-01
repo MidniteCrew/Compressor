@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compressor - SiteFly</title>
+</head>
+<body>
+    <!-- NavBar -->
+    <div class="top-header">
+        <a href="mailto:info@sitefly.ca" class="logo_email">
+            <img src="/images/sitefly_logo.png" class="sitefly_logo" alt="SiteFly logo">
+            <div class="top_header_text">
+                <h1>Compressor</h1>
+            </div>
+        </a>
+    </div>
+
+
+    <!-- Current Image Being Compressed -->
+     <div class="compressWrapper">
+
+        <!-- All User Actions -->
+        <div class="actionWrapper">
+            <button onclick="addImage()">Select Image(s)</button>
+            <button onclick="downloadImage()">Download</button>
+            <button onclick="reset()">Reset</button>
+            <input type="file" id="imageInput" accept="image/*" multiple style="display:none" onchange="loadImage(event)">
+        </div>
+
+        <!-- Current Image being compressed -->
+        <section class="compressingImage">
+            <img id="previewImage" src="#">
+        </section>
+
+        <!-- Queue of other images-->
+        <section id="imageQueue"></section>
+
+        <div class="compressBar">
+
+        </div>
+
+
+    </div>
+
+
+
+
+
+    <!-- CSS -->
+     <link rel="stylesheet" href="/css/global.css">
+     <link rel="stylesheet" href="/css/compressor.css">
+    <!-- JS -->
+     <script src="/js/actions.js"></script>
+    <script src="/js/compressor.js"></script>
+</body>
+</html>

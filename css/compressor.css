@@ -1,0 +1,46 @@
+/* ================================================ */
+/* ============ Image being compressed  =========== */
+/* ================================================ */
+.actionWrapper{
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.compressingImage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 3px solid blue;
+    padding: 1em;
+  }  
+
+.compressingImage img{
+    width: fit-content;
+    height: fit-content;
+    max-width: 85vw;
+    max-height: 85vh;
+
+    border: 3px solid red;
+}
+.compressBar{
+
+}
+.imageQueue {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    margin-top: 15px;
+    overflow-x: auto;
+    padding: 4px;
+}
+
+.queueItem {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+}

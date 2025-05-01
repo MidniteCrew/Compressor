@@ -1,0 +1,95 @@
+:root{
+    --offWhite: #efefff;
+    --siteflyBlack: #1c1c1c;
+}
+
+body{
+    margin: 0 auto;
+    justify-content: center;
+    font-family: 'Manrope', sans-serif;
+    background-color: var(--offWhite);
+}
+
+
+/* ====================== */
+/* ======== NAV ========= */
+/* ====================== */
+.top-header {
+    position: relative;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    padding-top: 10px;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.top_header_text {
+    padding: 0px 65px;
+    height: 65px;
+    color: var(--siteflyBlack);
+    font-size: 18px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1; 
+}
+
+.top_header_text h1 { font-weight: 500; }
+
+.sitefly_logo {
+    position: absolute;
+    width: 75px;
+    height: auto;
+    z-index: 1001;
+    margin-top: -12px;
+}
+
+.logo_email{
+    text-decoration: none;
+    transition: opacity 0.2s ease-in;
+}
+
+.logo_email:hover{
+    opacity: 0.70;
+}
+
+
+/* ========================== */
+/* ======== BUTTONS ========= */
+/* ========================== */
+.actionWrapper button {
+    display: inline-block;
+    padding: 7px 20px;
+    background-color: whitesmoke;
+    color: var(--siteflyBlack);
+    font-size: 15px;
+    border: 1px solid var(--siteflyBlack);
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+
+.button-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 100px;
+}
+
+.actionWrapper button:hover {
+    background-color: #b1addf;
+    transform: scale(1.1); 
+    transition: transform 0.3s ease; 
+    color: white;
+}
+
+.actionWrapper button:active {
+    transform: scale(0.98);
+    transition: transform 0.1s ease;
+}
