@@ -1,0 +1,43 @@
+
+    /* FOOTER */        
+    footer {
+        width: 100%;
+        padding: 20px 0;
+        background-color: #1c1d23; /* Match the background to your site theme */
+        color: white;
+        text-align: center;
+        position: relative;
+        bottom: 0;
+    }
+
+    .footer-content h2 {
+        margin: 0;
+        padding: 0;
+        font-size: 25px;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    .footer-content p {
+        margin: 10px;
+        font-size: 16px;
+        opacity: 0.6;
+        margin-bottom: 0px;
+    }
+
+    .footer-image img {
+        max-width: 150px;
+        margin-top: 1.5rem;
+        height: auto;
+    }
+
+    .footer-image-link {
+        display: inline-block;
+        transition: opacity 0.3s ease;
+    }
+
+    .footer-image img {
+        max-width: 150px;
+        height: auto;
+        display: block;
+    }

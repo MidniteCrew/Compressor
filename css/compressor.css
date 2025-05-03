@@ -1,40 +1,125 @@
 /* ================================================ */
-/* ============ Image being compressed  =========== */
+/* ============ USER INFORMATION  ================= */
 /* ================================================ */
-.actionWrapper{
+.compressWrapper{
+    margin: 0 auto;
+    width: 85vw;
+}
+
+.compressWrapper hr {
+    border: none;
+    height: 1.5px;
+    background: linear-gradient(to right, transparent, var(--siteflyBlack), transparent);
+}
+
+.topRow {
+    margin-top: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.percentageDiff {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.percentageBlock{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+#percentageValue {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.percentageLabel {
+    font-size: 0.8rem;
+    color: gray;
+    margin-top: 0.2rem;
+}
+
+.actionButtons {
+    flex: 1;
+    display: flex;
     justify-content: center;
+    gap: 1rem;
+}
+
+.fileSizeWrapper {
     display: flex;
     flex-direction: row;
+    align-items: center;
+    text-align: center;
     gap: 1rem;
+}
+.fileSizeBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fileSizeValue {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.fileSizeLabel {
+    font-size: 0.8rem;
+    color: gray;
+}
+.statsWrapper{
+    display: flex;
+    gap: 1rem;
+}
+
+
+/* ================================================ */
+/* ============ IMAGE BEING COMPRESSED  =========== */
+/* ================================================ */
+.sliderWrapper {
+    margin: 2rem auto;
+    text-align: center;
+}
+
+#compressionSlider {
+    width: 80%;
+}
+
+.contentWrapper{
+    margin: 0 auto;
+    width: 85vw;
 }
 
 .compressingImage {
     display: flex;
+    margin: 2rem auto;
     justify-content: center;
-    align-items: center;
+    border: 1.5px solid var(--siteflyBlack);
+}  
 
-    border: 3px solid blue;
-    padding: 1em;
-  }  
+.compressingImage,
+#imageQueue {
+    width: 100%;
+}
 
 .compressingImage img{
-    width: fit-content;
-    height: fit-content;
+    object-fit: contain;
     max-width: 85vw;
     max-height: 85vh;
-
-    border: 3px solid red;
 }
 .compressBar{
 
 }
-.imageQueue {
+#imageQueue {
     display: flex;
-    flex-direction: row;
-    gap: 6px;
-    margin-top: 15px;
-    overflow-x: auto;
-    padding: 4px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5rem;
 }
 
 .queueItem {
@@ -43,4 +128,6 @@
     object-fit: cover;
     border: 1px solid #aaa;
     border-radius: 3px;
+    cursor: pointer;
 }
+

@@ -4,11 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Compressor - SiteFly</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/numeric/1.2.6/numeric.min.js"></script>
 </head>
 <body>
     <!-- NavBar -->
     <div class="top-header">
-        <a href="mailto:info@sitefly.ca" class="logo_email">
+        <a href="https://sitefly.ca" class="logo_email" target="_blank" rel="nooper noreferrer">
             <img src="/images/sitefly_logo.png" class="sitefly_logo" alt="SiteFly logo">
             <div class="top_header_text">
                 <h1>Compressor</h1>
@@ -16,42 +18,86 @@
         </a>
     </div>
 
-
     <!-- Current Image Being Compressed -->
      <div class="compressWrapper">
-
+        <div class="intro">
+            <span class="emphasis">Image Compression, Tailored to You.</span>
+            <br>
+            <span class="introBody">Upload your image(s), adjust the compression level with a slider, 
+                and instantly see the visual changes and how much data you’re saving — in real time.
+            </span>
+        </div>
+        <hr>
         <!-- All User Actions -->
-        <div class="actionWrapper">
-            <button onclick="addImage()">Select Image(s)</button>
-            <button onclick="downloadImage()">Download</button>
-            <button onclick="reset()">Reset</button>
-            <input type="file" id="imageInput" accept="image/*" multiple style="display:none" onchange="loadImage(event)">
+        <div class="topRow">
+            <div class="percentageDiff">
+                <div class="percentageBlock">
+                    <div id="percentageValue">-95.48%</div>
+                    <div class="percentageLabel">Data Saved</div>
+                </div>
+            </div>
+
+            <div class="actionButtons">
+                <button onclick="addImage()">Select Image(s)</button>
+                <button onclick="downloadImage()">Download</button>
+                <button onclick="reset()">Reset</button>
+                <input type="file" id="imageInput" accept="image/*" multiple style="display:none" onchange="loadImage(event)">
+            </div>
+
+            <div class="fileSizeWrapper">
+                <div class="fileSizeBlock">
+                    <div id="originalSize" class="fileSizeValue">2.1 MB</div>
+                    <div class="fileSizeLabel">Original Size</div>
+                </div>
+                <div class="fileSizeBlock">
+                    <div id="newSize" class="fileSizeValue">84 KB</div>
+                    <div class="fileSizeLabel">New Size</div>
+                </div>
+            </div>
+        </div>
+        
+         <!-- Compression Level Slider -->
+        <div class="sliderWrapper">
+            <input type="range" id="compressionSlider" min="1" max="100" value="50" oninput="updateK(this.value)">
         </div>
 
-        <!-- Current Image being compressed -->
-        <section class="compressingImage">
-            <img id="previewImage" src="#">
-        </section>
+        <!-- Wrapper for all user defined content-->
+        <div class="contentWrapper">
+            <!-- Current Image being compressed -->
+            <section class="compressingImage">
+                <img id="previewImage" src="#">
+            </section>
 
-        <!-- Queue of other images-->
-        <section id="imageQueue"></section>
-
-        <div class="compressBar">
-
+            <!-- Queue of other images-->
+            <section id="imageQueue">
+                <img class="queueItem" src="#">
+            </section>
         </div>
-
-
     </div>
 
 
 
 
+    <footer>
+        <div class="footer-content">
+            <h2>SiteFly</h2>
+            <p>All Wrongs Reversed</p>
+            <p></p>Terms & Conditions | Cookies Policy | Disclaimer</p>
+        </div>
+        
+        <div class="footer-image">
+            <a target="_blank" class="footer-image-link" href="https://sitefly.ca">
+                <img src="../images/signature.jpg" alt="Footer Image" width="150" height="100">
+            </a>
+        </div>
+    </footer>
 
-    <!-- CSS -->
-     <link rel="stylesheet" href="/css/global.css">
-     <link rel="stylesheet" href="/css/compressor.css">
-    <!-- JS -->
-     <script src="/js/actions.js"></script>
-    <script src="/js/compressor.js"></script>
 </body>
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/global.css">
+    <link rel="stylesheet" href="/css/compressor.css">
+    <link rel="stylesheet" href="/css/footer.css">
+   <!-- JS -->
+   <script src="/js/actions.js"></script>
+   <script src="/js/compressor.js"></script>
 </html>

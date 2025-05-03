@@ -9,7 +9,22 @@ body{
     font-family: 'Manrope', sans-serif;
     background-color: var(--offWhite);
 }
+.intro{
+    margin: 1rem auto;
+    padding-bottom: 1.5rem;
+    justify-content: center;
+    width: 50%;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-align: center;
+}
+.emphasis{
+    font-size: 2rem;
+    font-weight: bolder;
+    line-height: 2;
+}
 
+.introBody{ line-height: 1.5; }
 
 /* ====================== */
 /* ======== NAV ========= */
@@ -22,7 +37,7 @@ body{
     justify-content: center; 
     padding-top: 10px;
     width: 100%;
-    margin-bottom: 50px;
+    margin-bottom: 10px;
 }
 
 .top_header_text {
@@ -60,7 +75,7 @@ body{
 /* ========================== */
 /* ======== BUTTONS ========= */
 /* ========================== */
-.actionWrapper button {
+.actionButtons button {
     display: inline-block;
     padding: 7px 20px;
     background-color: whitesmoke;
@@ -70,10 +85,9 @@ body{
     border-radius: 5px;
     cursor: pointer;
     text-decoration: none;
-    margin-top: 20px;
     font-weight: 500;
+    box-shadow: 0 0 2px var(--siteflyBlack);
 }
-
 
 .button-wrapper {
     display: flex;
@@ -82,14 +96,14 @@ body{
     margin-bottom: 100px;
 }
 
-.actionWrapper button:hover {
+.actionButtons button:hover {
     background-color: #b1addf;
     transform: scale(1.1); 
     transition: transform 0.3s ease; 
     color: white;
 }
 
-.actionWrapper button:active {
+.actionButtons button:active {
     transform: scale(0.98);
     transition: transform 0.1s ease;
 }

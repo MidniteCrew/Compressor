@@ -31,8 +31,8 @@ function loadImage(event){
             img.src = URL.createObjectURL(file);
             img.classList.add("queueItem"); // add to class 
 
-             // Store the file name without extension (property)
-             img.dataset.filename = file.name.split('.').slice(0, -1).join('.');
+            // Store the file name without extension (property)
+            img.dataset.filename = file.name.split('.').slice(0, -1).join('.');
 
 //TODO:     // STATE n: Swap this image with preview
             img.onclick = function () {
@@ -47,7 +47,6 @@ function loadImage(event){
             }
             queueContainer.appendChild(img);
         }
-
     }
 }
 
@@ -67,5 +66,11 @@ function downloadImage() {
 /* ========== Button 2: Reset Images =============== */
 /* ================================================= */
 function reset () {
-    
+    const confirmReset = confirm("Are you sure you want to reset all images?");
+    if (!confirmReset) return;
+
+    previewImage.src = "#"; 
+    queueContainer.innerHTML = ""; 
+    originalFileName = ""; 
+    document.getElementById("imageInput").value = ""; 
 }
